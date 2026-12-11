@@ -1,6 +1,6 @@
 ---
 title: R3ADR Privacy Policy
-permalink: /en/
+permalink: /privacy/en/
 lang: en
 ---
 
