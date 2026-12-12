@@ -8,9 +8,9 @@ lang: en
 
 [한국어](../) · **English**
 
-**Developer** [Developer name shown on Google Play]  
-**Privacy contact** [Public contact email address]  
-**Effective date** [YYYY-MM-DD]
+**Developer** DALLA'S BIASED COMPANY  
+**Privacy contact** dallasbiasedcompany@gmail.com  
+**Effective date** 2026-12-13
 
 R3ADR is an Android app for organizing and reading ebooks you already have. You can read books stored on your device without creating a separate R3ADR account. This policy explains how R3ADR handles information when you use the library, remote storage, reading progress sync, ads, and purchases.
 
@@ -39,7 +39,7 @@ Google Play processes ad removal purchases. R3ADR uses the product ID, purchase 
 - **Delete Drive sync records.** Go to **App settings → General → Edit sync account → Delete all sync history** to delete the R3ADR sync records for all devices in the connected Google Account. Your books and reading records stored on your device are kept.
 - **Stop syncing.** Select **Disconnect** from the same menu to stop syncing from this device. Use **Delete all sync history** to remove records already stored in Drive.
 - **Delete data stored on your device.** Clear R3ADR's app storage in Android settings to remove app settings, storage registrations, reading records, and cached data. You can manage the books saved in your selected folders directly in those folders.
-- **Contact us and exercise your rights.** You or your legal representative can use the email address above to request access, correction, deletion, or restriction of processing. If you contact us, we use your reply address and the contents of your message to respond and follow up. We keep inquiry records for **[Support inquiry retention period]** and then delete them. If the law requires us to retain them, we keep them for the applicable period.
+- **Contact us and exercise your rights.** You or your legal representative can use the email address above to request access, correction, deletion, or restriction of processing. If you contact us, we use your reply address and the contents of your message to respond and follow up. We keep inquiry records for **One year after the inquiry is resolved** and then delete them. If the law requires us to retain them, we keep them for the applicable period.
 
 ## 5. This website and changes to this policy
 
