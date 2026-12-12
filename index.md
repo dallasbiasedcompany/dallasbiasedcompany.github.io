@@ -6,7 +6,7 @@ lang: ko
 
 # R3ADR 개인정보처리방침
 
-**한국어** · [English](./en/)
+**한국어** · [English](/privacy/en/) · [서비스 이용약관](/terms/)
 
 **운영자** DALLA'S BIASED COMPANY  
 **개인정보 문의** dallasbiasedcompany@gmail.com  
