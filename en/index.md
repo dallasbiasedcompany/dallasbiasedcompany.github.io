@@ -6,7 +6,7 @@ lang: en
 
 # R3ADR Privacy Policy
 
-[한국어](../) · **English**
+[한국어](/privacy/) · **English** · [Terms of Service](/terms/en/)
 
 **Developer** DALLA'S BIASED COMPANY  
 **Privacy contact** dallasbiasedcompany@gmail.com  
