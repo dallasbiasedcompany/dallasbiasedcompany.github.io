@@ -8,9 +8,9 @@ lang: ko
 
 **한국어** · [English](./en/)
 
-**운영자** DALLA'S BIASED COMPANY 
-**개인정보 문의** dallasbiasedcompany@gmail.com
-**시행일** 2026년 12월 13일
+**운영자** DALLA'S BIASED COMPANY  
+**개인정보 문의** dallasbiasedcompany@gmail.com  
+**시행일** 2026년 12월 13일  
 
 R3ADR은 사용자가 보유한 전자책을 정리하고 읽는 Android 앱입니다. 기기에 저장된 책은 별도 R3ADR 계정 없이 읽을 수 있습니다. 이 방침은 서재, 원격 저장소, 독서 기록 동기화, 광고 및 구매 기능을 이용할 때 처리하는 정보를 설명합니다.
 
