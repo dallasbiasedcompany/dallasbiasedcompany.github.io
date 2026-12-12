@@ -10,7 +10,7 @@ lang: en
 
 **Developer** DALLA'S BIASED COMPANY  
 **Privacy contact** dallasbiasedcompany@gmail.com  
-**Effective date** 2026-12-13
+**Effective date** December 13, 2026
 
 R3ADR is an Android app for organizing and reading ebooks you already have. You can read books stored on your device without creating a separate R3ADR account. This policy explains how R3ADR handles information when you use the library, remote storage, reading progress sync, ads, and purchases.
 
