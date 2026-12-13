@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="{{ page.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title }}</title>
+  <link rel="canonical" href="{{ page.destination | absolute_url }}">
+  <script>
+    location.replace("{{ page.destination }}" + location.search + location.hash);
+  </script>
+  <noscript><meta http-equiv="refresh" content="0; url={{ page.destination }}"></noscript>
+</head>
+<body><a href="{{ page.destination }}">{{ page.title }}</a></body>
+</html>
