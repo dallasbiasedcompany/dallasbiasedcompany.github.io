@@ -6,7 +6,7 @@ lang: ko
 
 # LIBRN 서비스 이용약관 및 제품 사용권 계약
 
-**시행일 2026년 12월 23일** · [English](/LIBRN/terms/en/) · [사용설명서](/LIBRN/) · [개인정보처리방침](/LIBRN/privacy/)
+**시행일 2026년 12월 23일** · [English](/LIBRN/terms/en/) · [사용설명서](/LIBRN/help/) · [개인정보처리방침](/LIBRN/privacy/)
 
 ## 1. 서비스와 사용권
 

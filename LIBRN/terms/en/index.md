@@ -6,7 +6,7 @@ lang: en
 
 # LIBRN terms of service and end user license agreement
 
-**Effective December 23, 2026** · [한국어](/LIBRN/terms/) · [User guide](/LIBRN/en/) · [Privacy](/LIBRN/privacy/en/)
+**Effective December 23, 2026** · [한국어](/LIBRN/terms/) · [User guide](/LIBRN/help/en/) · [Privacy](/LIBRN/privacy/en/)
 
 ## 1. Product and license
 

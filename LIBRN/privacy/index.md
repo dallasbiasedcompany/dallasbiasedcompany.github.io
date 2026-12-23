@@ -6,7 +6,7 @@ lang: ko
 
 # LIBRN 개인정보처리방침
 
-**시행일 2026년 12월 23일** · [English](/LIBRN/privacy/en/) · [사용설명서](/LIBRN/) · [서비스 이용약관](/LIBRN/terms/)
+**시행일 2026년 12월 23일** · [English](/LIBRN/privacy/en/) · [사용설명서](/LIBRN/help/) · [서비스 이용약관](/LIBRN/terms/)
 
 DALLA'S BIASED COMPANY는 Windows용 LIBRN과 사용권 서비스에서 다음 정보를 처리합니다. 도서를 목록에 추가하거나 메타데이터를 편집하고 미리 볼 때 사용권 등록은 선택 사항입니다.
 

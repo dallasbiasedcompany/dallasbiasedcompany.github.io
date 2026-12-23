@@ -6,7 +6,7 @@ lang: en
 
 # LIBRN privacy policy
 
-**Effective December 23, 2026** · [한국어](/LIBRN/privacy/) · [User guide](/LIBRN/en/) · [Terms](/LIBRN/terms/en/)
+**Effective December 23, 2026** · [한국어](/LIBRN/privacy/) · [User guide](/LIBRN/help/en/) · [Terms](/LIBRN/terms/en/)
 
 DALLA'S BIASED COMPANY provides LIBRN for Windows and its licensing service. You can list books, edit metadata and preview changes without registration.
 

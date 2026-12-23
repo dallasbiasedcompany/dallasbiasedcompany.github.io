@@ -16,4 +16,4 @@ permalink: /
 
 PC와 NAS 공유 폴더에 있는 전자책의 제목, 저자, 시리즈, 권 번호와 파일명을 한 번에 편집하는 Windows 앱입니다.
 
-[사용설명서](/LIBRN/) · [Windows 다운로드](https://github.com/dallasbiasedcompany/LIBRN-Releases/releases) · [개인정보처리방침](/LIBRN/privacy/) · [서비스 이용약관](/LIBRN/terms/)
+[사용설명서](/LIBRN/help/) · [Windows 다운로드](https://github.com/dallasbiasedcompany/LIBRN-Releases/releases) · [개인정보처리방침](/LIBRN/privacy/) · [서비스 이용약관](/LIBRN/terms/)
