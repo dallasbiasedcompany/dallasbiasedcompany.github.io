@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 410" fill="none">
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#77c7dc"/><stop offset="1" stop-color="#ffdbab"/></linearGradient>
+ <linearGradient id="spine"><stop stop-color="#152950" stop-opacity="0"/><stop offset=".5" stop-color="#152950" stop-opacity=".22"/><stop offset="1" stop-color="#152950" stop-opacity="0"/></linearGradient>
+ <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="1.1" fill="#6b88b2" opacity=".45"/></pattern>
+</defs>
+<rect x="4" y="4" width="592" height="402" rx="21" fill="#102548" stroke="#456492" stroke-width="2"/>
+<rect x="6" y="6" width="588" height="398" rx="20" fill="url(#dots)"/>
+<g transform="translate(0 4)">
+<rect x="71" y="52" width="458" height="291" rx="9" fill="#b8c8db"/>
+<rect x="71" y="46" width="458" height="291" rx="9" fill="#e3e9f2"/>
+<rect x="71" y="40" width="458" height="291" rx="9" fill="#fffbef"/>
+<rect x="90" y="60" width="192" height="230" rx="3" fill="url(#sky)"/>
+<circle cx="216" cy="124" r="33" fill="#fff1ce"/>
+<path d="M90 201L152 131L194 181L234 148L282 199V290H90Z" fill="#5c8ea1"/>
+<path d="M90 222L146 184L210 211L282 169V290H90Z" fill="#246478"/>
+<path d="M90 240L165 219L237 250L282 232V290H90Z" fill="#193957"/>
+<path d="M185 290Q144 270 181 261T171 233Q206 245 193 252T229 290Z" fill="#ffac62"/>
+<path d="M326 83H394" stroke="#ef8735" stroke-width="7"/>
+<path d="M326 111H483M326 127H433" stroke="#213f65" stroke-width="10"/>
+<path stroke="#94a2ad" stroke-width="4" d="M326 166H499M326 179H490M326 192H504M326 205H461M326 230H500M326 243H496M326 256H502M326 269H435"/>
+<path stroke="#a6acac" stroke-width="3" d="M90 311H110M490 311H510"/>
+<rect x="278" y="40" width="44" height="291" fill="url(#spine)"/>
+<path d="M300 24V358" stroke="#fa8b3e" stroke-dasharray="6 5" stroke-width="2"/>
+<path d="M82 27H58V51M518 27H542V51M82 356H58V332M518 356H542V332" stroke="#ff9b51" stroke-width="5" stroke-linecap="round"/>
+</g>
+<g font-family="Segoe UI,sans-serif" font-weight="700" font-size="14" letter-spacing="2"><text x="73" y="388" fill="#bbdafa">PNG</text><path d="M126 383H445M438 378L446 383L438 388" stroke="#7798c7" stroke-width="2"/><text x="458" y="388" fill="#ffb071">PDF + ZIP</text></g></svg>
